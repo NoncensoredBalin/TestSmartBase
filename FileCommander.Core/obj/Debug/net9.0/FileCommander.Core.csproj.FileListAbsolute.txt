@@ -1,0 +1,11 @@
+D:\TestPerm\FileCommander.Core\bin\Debug\net9.0\FileCommander.Core.deps.json
+D:\TestPerm\FileCommander.Core\bin\Debug\net9.0\FileCommander.Core.dll
+D:\TestPerm\FileCommander.Core\bin\Debug\net9.0\FileCommander.Core.pdb
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\FileCommander.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\FileCommander.Core.AssemblyInfoInputs.cache
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\FileCommander.Core.AssemblyInfo.cs
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\FileCommander.Core.csproj.CoreCompileInputs.cache
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\FileCommander.Core.dll
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\refint\FileCommander.Core.dll
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\FileCommander.Core.pdb
+D:\TestPerm\FileCommander.Core\obj\Debug\net9.0\ref\FileCommander.Core.dll

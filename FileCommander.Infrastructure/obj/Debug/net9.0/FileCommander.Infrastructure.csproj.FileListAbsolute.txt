@@ -1,0 +1,15 @@
+D:\TestPerm\FileCommander.Infrastructure\bin\Debug\net9.0\FileCommander.Infrastructure.deps.json
+D:\TestPerm\FileCommander.Infrastructure\bin\Debug\net9.0\FileCommander.Infrastructure.dll
+D:\TestPerm\FileCommander.Infrastructure\bin\Debug\net9.0\FileCommander.Infrastructure.pdb
+D:\TestPerm\FileCommander.Infrastructure\bin\Debug\net9.0\FileCommander.Core.dll
+D:\TestPerm\FileCommander.Infrastructure\bin\Debug\net9.0\FileCommander.Core.pdb
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileCommander.Infrastructure.csproj.AssemblyReference.cache
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileCommander.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileCommander.Infrastructure.AssemblyInfoInputs.cache
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileCommander.Infrastructure.AssemblyInfo.cs
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileCommander.Infrastructure.csproj.CoreCompileInputs.cache
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileComm.EBC5139A.Up2Date
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileCommander.Infrastructure.dll
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\refint\FileCommander.Infrastructure.dll
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\FileCommander.Infrastructure.pdb
+D:\TestPerm\FileCommander.Infrastructure\obj\Debug\net9.0\ref\FileCommander.Infrastructure.dll

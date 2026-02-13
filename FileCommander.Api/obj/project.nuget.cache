@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Kl9RIyXOVw4=",
+  "success": true,
+  "projectFilePath": "D:\\TestPerm\\FileCommander.Api\\FileCommander.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\xerny\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.12\\microsoft.aspnetcore.openapi.9.0.12.nupkg.sha512",
+    "C:\\Users\\xerny\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
